@@ -1,6 +1,6 @@
 # Automated Essay Scoring (AES)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tsailgan/automated-essay-scoring/blob/main/automated-essay-scoring.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tsailgan/ML-automated-essay-scoring/blob/main/automated-essay-scoring.ipynb)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Framework](https://img.shields.io/badge/Framework-Transformer%20%7C%20Scikit--Learn-blue)](https://huggingface.co/docs/transformers/index)
 
